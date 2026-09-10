@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jibin E | Python & Backend Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Jibin E</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                <span>Open to Work & Opportunities</span>
+            </div>
+            <h1 class="hero-title">Hi, I'm <span class="text-gradient">Jibin E</span></h1>
+            <h2 class="typing-container">
+                <span class="typing-text" id="typing-text"></span><span class="cursor">&nbsp;</span>
+            </h2>
+            <p class="hero-description">
+                MCA student & Backend Developer specializing in Python, Flask, RESTful API architecture, and database design. Based in Kanyakumari, Tamil Nadu.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="title-prefix">//</span> About Me</h2>
+            <div class="about-grid">
+                <div class="profile-photo-container">
+                    <img src="profile.jpg" alt="Jibin E - Professional Passport Photo" class="profile-photo">
+                </div>
+                <div class="about-card terminal-card">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">about_jibin.py</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="code-keyword">class</span> <span class="code-class">Developer</span>:</p>
+                        <p class="indent-1"><span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):</p>
+                        <p class="indent-2">self.name = <span class="code-str">"Jibin E"</span></p>
+                        <p class="indent-2">self.role = <span class="code-str">"Python / Backend Developer"</span></p>
+                        <p class="indent-2">self.degree = <span class="code-str">"MCA @ Anna University"</span></p>
+                        <p class="indent-2">self.current_role = <span class="code-str">"Software Developer Intern @ Numota Technology"</span></p>
+                        <p class="indent-2">self.passions = [<span class="code-str">"Clean Architecture"</span>, <span class="code-str">"API Design"</span>, <span class="code-str">"Database Optimization"</span>]</p>
+                    </div>
+                </div>
+                <div class="about-details">
+                    <p class="about-text">
+                        I am a dedicated Python and backend developer currently pursuing my Master of Computer Applications (MCA) under Anna University. With a strong passion for building clean, scalable backend architecture, I focus on constructing robust RESTful APIs and reliable data models.
+                    </p>
+                    <p class="about-text">
+                        Currently, I am working as a Software Developer Intern at Numota Technology, where I design modular Flask APIs and integrate AI-powered capabilities into web applications.
+                    </p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">Kanyakumari, Tamil Nadu</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <a href="mailto:jibinedwin2003@gmail.com" class="info-value link">jibinedwin2003@gmail.com</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Phone:</span>
+                            <a href="tel:+917448692998" class="info-value link">+91-74486-92998</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">LinkedIn:</span>
+                            <a href="https://linkedin.com/in/jibinedwin" target="_blank" class="info-value link">linkedin.com/in/jibinedwin</a>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">GitHub:</span>
+                            <a href="https://github.com/jibinedwin" target="_blank" class="info-value link">github.com/jibinedwin</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="title-prefix">//</span> Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3 class="skill-category">Languages</h3>
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3 class="skill-category">Backend & Web</h3>
+                    <ul class="skill-list">
+                        <li>Flask</li>
+                        <li>Spring Boot</li>
+                        <li>RESTful APIs</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3 class="skill-category">Databases</h3>
+                    <ul class="skill-list">
+                        <li>MySQL</li>
+                        <li>SQLite</li>
+                        <li>Database Design</li>
+                        <li>SQL Joins</li>
+                        <li>JPA</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3 class="skill-category">Tools & CS Core</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Postman</li>
+                        <li>VS Code</li>
+                        <li>OOP</li>
+                        <li>DBMS</li>
+                        <li>DSA</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="title-prefix">//</span> Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="role-title">Software Developer Intern</h3>
+                                <div class="company-name">Numota Technology · Thoothoor, Kanyakumari</div>
+                            </div>
+                            <div class="period-badge">June 2026 – Present</div>
+                        </div>
+                        <ul class="experience-bullets">
+                            <li>Developed backend applications using Python and Flask with modular architecture.</li>
+                            <li>Designed RESTful APIs for CRUD operations and core backend functionality.</li>
+                            <li>Structured MySQL databases for reliable data storage and quick retrieval.</li>
+                            <li>Integrated AI-powered features directly into Flask backend services.</li>
+                            <li>Debugged Flask framework issues and improved API execution stability.</li>
+                            <li>Utilized Git and GitHub for version control, code management, and collaboration.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="title-prefix">//</span> Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Online Examination System</h3>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">SQLite</span>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Admin and student panels with automatic grading engine for instant results.</li>
+                            <li>5-table SQLite relational schema (exams, questions, students, results, answers).</li>
+                            <li>Countdown timer feature with automatic test submission on timer expiry.</li>
+                        </ul>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/jibinedwin/Online_Examination_System" target="_blank" class="project-link">
+                            GitHub Repository &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Student Management System</h3>
+                        <div class="tech-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">Spring Data JPA</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Full CRUD REST API supporting query search, filtering, and pagination.</li>
+                            <li>8-field MySQL schema featuring clean JPA entity mapping.</li>
+                            <li>Bean Validation and custom global exception handling middleware.</li>
+                        </ul>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/jibinedwin/Student_Management_System" target="_blank" class="project-link">
+                            GitHub Repository &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Online Cab Booking System</h3>
+                        <div class="tech-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Responsive cab booking platform created in collaboration with a 3-member team.</li>
+                            <li>MySQL data layer handling customers, drivers, routes, and bookings.</li>
+                            <li>Client-side form validation and interactive booking management UI.</li>
+                        </ul>
+                    </div>
+                    <div class="project-footer">
+                        <span class="project-link disabled">Team Project</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="two-column-grid">
+                <!-- Education Column -->
+                <div>
+                    <h2 class="section-title"><span class="title-prefix">//</span> Education</h2>
+                    <div class="education-list">
+                        <div class="education-card glass-card">
+                            <h3 class="edu-degree">MCA — Master of Computer Applications</h3>
+                            <div class="edu-institution">Hindusthan College of Engineering and Technology</div>
+                            <div class="edu-meta">Anna University · Coimbatore · 2024–2026</div>
+                            <div class="edu-score">CGPA: 7.5 / 10</div>
+                        </div>
+                        <div class="education-card glass-card">
+                            <h3 class="edu-degree">BCA — Bachelor of Computer Applications</h3>
+                            <div class="edu-institution">Malankara Catholic College</div>
+                            <div class="edu-meta">Manonmaniam Sundaranar University · Kanyakumari · 2021–2024</div>
+                            <div class="edu-score">CGPA: 7.2 / 10</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications Column -->
+                <div>
+                    <h2 class="section-title"><span class="title-prefix">//</span> Certifications</h2>
+                    <div class="certifications-list">
+                        <div class="cert-card glass-card">
+                            <div class="cert-icon">📜</div>
+                            <div>
+                                <h3 class="cert-name">Python Programming</h3>
+                                <div class="cert-issuer">Udemy · 2025</div>
+                            </div>
+                        </div>
+                        <div class="cert-card glass-card">
+                            <div class="cert-icon">📜</div>
+                            <div>
+                                <h3 class="cert-name">Java Programming</h3>
+                                <div class="cert-issuer">NPTEL · 2026</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="title-prefix">//</span> Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="status-badge mb-4">
+                        <span class="status-dot"></span>
+                        <span>Open to Opportunities</span>
+                    </div>
+                    <h3 class="contact-heading">Let's connect and build together</h3>
+                    <p class="contact-subtext">
+                        Whether you have a job opportunity, a project idea, or just want to discuss backend development and API design, feel free to drop me a message.
+                    </p>
+                    <div class="contact-links-list">
+                        <a href="mailto:jibinedwin2003@gmail.com" class="contact-link-item">
+                            <span class="icon">✉</span> jibinedwin2003@gmail.com
+                        </a>
+                        <a href="tel:+917448692998" class="contact-link-item">
+                            <span class="icon">📞</span> +91-74486-92998
+                        </a>
+                        <a href="https://linkedin.com/in/jibinedwin" target="_blank" class="contact-link-item">
+                            <span class="icon">🔗</span> linkedin.com/in/jibinedwin
+                        </a>
+                        <a href="https://github.com/jibinedwin" target="_blank" class="contact-link-item">
+                            <span class="icon">💻</span> github.com/jibinedwin
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-container glass-card">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Hello Jibin, I'd like to talk about..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Jibin E. All rights reserved.</p>
+            <p class="footer-subtext">Designed with terminal aesthetics & built with HTML/CSS/JS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
