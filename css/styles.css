@@ -750,11 +750,6 @@ body {
     font-size: 0.9rem;
 }
 
-.footer-subtext {
-    font-family: var(--font-heading);
-    font-size: 0.8rem;
-    color: var(--text-dim);
-}
 
 /* Responsive Styles */
 @media (max-width: 768px) {
