@@ -1,378 +1,654 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jibin E | Python & Backend Developer Portfolio</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="icon" href="images/favicon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1eb">
+  <title>Jibin E — Python &amp; Backend Developer</title>
+  <meta name="description" content="Jibin E is a Python and backend developer building clean, scalable Flask APIs and reliable data models.">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..700&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=The+Nautigal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>[data-reveal]{opacity:1!important}.loader{display:none!important}.contact__badge-inner{transform:rotateY(180deg)}.contact__links{display:grid}.stage,.hero__slot{display:none!important}</style></noscript>
 </head>
 <body>
-    <div class="bg-grid"></div>
+  <svg class="qr-defs" aria-hidden="true" focusable="false"><symbol id="qr-code" viewBox="0 0 37 37"><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM17 6h1v1h-1zM21 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM14 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM23 12h1v1h-1zM27 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM32 13h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM29 14h1v1h-1zM30 14h1v1h-1zM32 14h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM14 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM22 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM4 16h1v1h-1zM7 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM23 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM31 16h1v1h-1zM4 17h1v1h-1zM8 17h1v1h-1zM13 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM19 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM28 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM32 18h1v1h-1zM4 19h1v1h-1zM6 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM22 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM23 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM32 20h1v1h-1zM8 21h1v1h-1zM11 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM32 22h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM19 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM32 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM17 30h1v1h-1zM18 30h1v1h-1zM19 30h1v1h-1zM22 30h1v1h-1zM25 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM15 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM29 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM16 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM24 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM32 32h1v1h-1z"/></symbol></svg>
+  <a class="skip-link" href="#work">Skip to selected work</a>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">Jibin E</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
+  <!-- Loader -->
+  <div class="loader" data-loader aria-hidden="true">
+    <div class="loader__sheet">
+      <div class="loader__mark">
+        <p class="loader__name">Jibin E</p>
+        <p class="loader__role">Python &amp; Backend Developer</p>
+      </div>
+      <p class="loader__foot">Portfolio</p>
+    </div>
+  </div>
+
+  <!-- Backdrop: light on a wall -->
+  <div class="wall" aria-hidden="true">
+    <div class="wall__scene">
+      <div class="wall__wash"></div>
+      <div class="wall__light" data-wall-light>
+        <div class="wall__beam">
+          <i class="wall__pane"></i><i class="wall__pane"></i><i class="wall__pane"></i><i class="wall__pane"></i>
+        </div>
+        <canvas class="wall__leaves" data-leaves></canvas>
+      </div>
+    </div>
+    <div class="wall__grain"></div>
+  </div>
+
+  <main id="top">
+    <!-- ═══ Hero ═══ -->
+    <section class="hero" id="hero" data-hero aria-labelledby="hero-title">
+      <div class="stage" data-stage>
+        <div class="stage__shadow" data-shadow aria-hidden="true"></div>
+        <canvas class="stage__rope" data-rope aria-hidden="true"></canvas>
+        <div class="stage__badge" data-badge-wrap>
+          <div class="pass" data-badge role="group" tabindex="0" aria-label="Developer pass. Press Enter to turn it over for contact details.">
+            <div class="pass__face pass__face--front">
+              <span class="pass__slot" aria-hidden="true"></span>
+              <div class="pass__head">
+                <span class="pass__brand">Jibin E</span>
+                <svg class="pass__nfc" viewBox="4 2.5 13 19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                  <path d="M5.83 8.79A5 5 0 0 1 5.83 15.21"></path>
+                  <path d="M8.89 6.21A9 9 0 0 1 8.89 17.79"></path>
+                  <path d="M11.96 3.64A13 13 0 0 1 11.96 20.36"></path>
+                </svg>
+              </div>
+              <div class="pass__photo">
+                <img src="images/profile.jpg" alt="Jibin E" width="768" height="890" draggable="false">
+              </div>
+              <div class="pass__identity">
+                <div>
+                  <p class="pass__name">Jibin E</p>
+                  <p class="pass__role">Backend Developer</p>
+                </div>
+                <svg class="pass__qr" viewBox="0 0 29 29" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><use href="#qr-code"/></svg>
+              </div>
+              <div class="pass__status">
+                <span class="pass__live"><i aria-hidden="true"></i>Available for projects</span>
+                <span class="pass__serial">№ 0001</span>
+              </div>
+              <div class="pass__foot">
+                <span>Developer pass — MMXXVI</span>
+                <span class="pass__braille" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="pass__face pass__face--back">
+              <span class="pass__slot" aria-hidden="true"></span>
+              <div class="pass__head">
+                <span class="pass__brand">Contact</span>
+                <span class="pass__serial">№ 0001</span>
+              </div>
+              <ul class="pass__links">
+                <li><a href="mailto:jibinedwin2003@gmail.com"><span>Email</span><strong>jibinedwin2003@gmail.com</strong></a></li>
+                <li><a href="https://linkedin.com/in/jibinedwin" target="_blank" rel="noopener"><span>LinkedIn</span><strong>in/jibinedwin</strong></a></li>
+                <li><a href="tel:+917448692998"><span>Phone</span><strong>+91 74486 92998</strong></a></li>
+                <li><a href="https://github.com/jibinedwin" target="_blank" rel="noopener"><span>GitHub</span><strong>github.com/jibinedwin</strong></a></li>
+              </ul>
+              <div class="pass__foot">
+                <span>Kanyakumari, India</span>
+                <span>Developer pass · MMXXVI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <canvas class="stage__dust" data-dust aria-hidden="true"></canvas>
+      </div>
+
+      <header class="site-head" data-reveal="fade">
+        <div class="shell site-head__inner">
+          <a class="brand" href="#top">Jibin E</a>
+          <nav class="nav" aria-label="Primary">
+            <a href="#identity">About</a>
+            <a href="#work">Work</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <div class="shell hero__layout">
+        <div class="hero__slot" data-badge-slot aria-hidden="true"></div>
+        <div class="hero__copy" data-hero-copy>
+          <p class="hero__eyebrow" data-reveal="lift"><span aria-hidden="true"></span>Portfolio</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line" data-reveal="rise">Hello,</span>
+            <span class="hero__sign" data-reveal="sign">I’m Jibin<span class="sr-only">,</span></span>
+            <span class="hero__line hero__line--italic" data-reveal="rise">a backend developer.</span>
+          </h1>
+          <p class="hero__lede" data-reveal="fade">
+            I build clean, scalable backend systems — RESTful APIs, reliable data models and
+            Flask services that keep working as the product grows.
+          </p>
+          <div class="hero__actions">
+            <a class="btn-pill" data-reveal="lift" data-magnetic href="mailto:jibinedwin2003@gmail.com">
+              Start a project
+              <span class="btn-pill__knob" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M2.5 7h9M8 3.5 11.5 7 8 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+            <a class="link-rule" data-reveal="lift" href="#identity">About Me</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="shell hero__foot" data-reveal="fade" data-hero-foot>
+        <p class="hero__cue"><span aria-hidden="true"></span>Scroll</p>
+      </div>
+    </section>
+
+    <!-- ═══ Identity ═══ -->
+    <section class="identity" id="identity" data-identity aria-labelledby="identity-title">
+      <div class="identity__lanyard" aria-hidden="true">
+        <div class="identity__swing">
+          <canvas class="identity__rope" data-identity-rope aria-hidden="true"></canvas>
+          <div class="identity__pass" data-identity-pass>
+            <div class="pass">
+              <div class="pass__face pass__face--front">
+                <span class="pass__slot"></span>
+                <div class="pass__head">
+                  <span class="pass__brand">Jibin E</span>
+                  <svg class="pass__nfc" viewBox="4 2.5 13 19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <path d="M5.83 8.79A5 5 0 0 1 5.83 15.21"></path>
+                    <path d="M8.89 6.21A9 9 0 0 1 8.89 17.79"></path>
+                    <path d="M11.96 3.64A13 13 0 0 1 11.96 20.36"></path>
+                  </svg>
+                </div>
+                <div class="pass__photo">
+                  <img src="images/profile.jpg" alt="Jibin E" width="768" height="890" draggable="false">
+                </div>
+                <div class="pass__identity">
+                  <div>
+                    <p class="pass__name">Jibin E</p>
+                    <p class="pass__role">Backend Developer</p>
+                  </div>
+                  <svg class="pass__qr" viewBox="0 0 29 29" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><use href="#qr-code"/></svg>
+                </div>
+                <div class="pass__status">
+                  <span class="pass__live"><i aria-hidden="true"></i>Available for projects</span>
+                  <span class="pass__serial">№ 0001</span>
+                </div>
+                <div class="pass__foot">
+                  <span>Developer pass — MMXXVI</span>
+                  <span class="pass__braille" aria-hidden="true"></span>
+                </div>
+              </div>
+              <div class="pass__face pass__face--back">
+                <span class="pass__slot"></span>
+                <div class="pass__head">
+                  <span class="pass__brand">Contact</span>
+                  <span class="pass__serial">№ 0001</span>
+                </div>
+                <ul class="pass__links">
+                  <li><a href="mailto:jibinedwin2003@gmail.com" tabindex="-1"><span>Email</span><strong>jibinedwin2003@gmail.com</strong></a></li>
+                  <li><a href="https://github.com/jibinedwin" target="_blank" rel="noopener" tabindex="-1"><span>GitHub</span><strong>github.com/jibinedwin</strong></a></li>
+                </ul>
+                <div class="pass__foot">
+                  <span>Kanyakumari, India</span>
+                  <span>Developer pass · MMXXVI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="identity__frame" data-frame aria-hidden="true">
+        <i class="identity__corner identity__corner--tl"></i>
+        <i class="identity__corner identity__corner--tr"></i>
+        <i class="identity__corner identity__corner--bl"></i>
+        <i class="identity__corner identity__corner--br"></i>
+        <span class="identity__tag identity__tag--tl">Identity check</span>
+        <span class="identity__tag identity__tag--tr">№ 0001</span>
+        <span class="identity__tag identity__tag--bl" data-status>Aligning</span>
+        <span class="identity__tag identity__tag--br"><span data-count>000</span>%</span>
+        <div class="identity__glass">
+          <div class="identity__beam" data-beam></div>
+        </div>
+      </div>
+
+      <div class="identity__panel" data-panel>
+        <dl class="identity__facts">
+          <div class="identity__fact" data-fact>
+            <dt><svg class="identity__icon" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M8 8.2a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4ZM2.8 13.6c.6-2.6 2.7-3.9 5.2-3.9s4.6 1.3 5.2 3.9"/></svg>Name</dt>
+            <dd><span>Jibin E</span></dd>
+          </div>
+          <div class="identity__fact" data-fact>
+            <dt><svg class="identity__icon" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M6 4.5 2.5 8 6 11.5M10 4.5 13.5 8 10 11.5"/></svg>Role</dt>
+            <dd><span>Python / Backend Developer</span></dd>
+          </div>
+          <div class="identity__fact" data-fact>
+            <dt><svg class="identity__icon" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M8 14s4.2-3.9 4.2-7.4a4.2 4.2 0 0 0-8.4 0C3.8 10.1 8 14 8 14ZM8 8.1a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2Z"/></svg>Location</dt>
+            <dd><span>Kanyakumari, India</span></dd>
+          </div>
+          <div class="identity__fact" data-fact>
+            <dt><svg class="identity__icon" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M8 13.5a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11ZM8 5v3.2l2 1.3"/></svg>Experience</dt>
+            <dd><span>Software Developer Intern</span><span>Numota Technology</span></dd>
+          </div>
+          <div class="identity__fact" data-fact>
+            <dt><svg class="identity__icon" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M8 2.5 9.4 6.6 13.5 8 9.4 9.4 8 13.5 6.6 9.4 2.5 8l4.1-1.4Z"/></svg>Speciality</dt>
+            <dd><span>Python &amp; Flask APIs</span><span>Database design</span></dd>
+          </div>
+          <div class="identity__fact" data-fact>
+            <dt><svg class="identity__icon" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8h10M9.2 4.2 13 8l-3.8 3.8"/></svg>Currently</dt>
+            <dd><span>Open to new opportunities</span></dd>
+          </div>
+        </dl>
+
+        <div class="identity__verdict" data-verdict>
+          <h2 id="identity-title"><i class="identity__seal" aria-hidden="true"></i>Identity <em>Verified.</em></h2>
+          <p>MCA candidate at Anna University building modular Flask APIs and AI-powered
+            features at Numota Technology — with a focus on clean architecture, REST design
+            and dependable data models.</p>
+          <a class="identity__cta" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          <svg class="identity__stamp" data-stamp viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <path id="stamp-ring" d="M13.8 60a46.2 46.2 0 1 1 92.4 0a46.2 46.2 0 1 1-92.4 0"/>
+              <filter id="stamp-ink" x="-5%" y="-5%" width="110%" height="110%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" seed="4" result="noise"/>
+                <feColorMatrix in="noise" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.3 1.95" result="ink"/>
+                <feComposite in="SourceGraphic" in2="ink" operator="in"/>
+              </filter>
+            </defs>
+            <g filter="url(#stamp-ink)">
+              <circle cx="60" cy="60" r="56" stroke-width="2.9"/>
+              <circle cx="60" cy="60" r="41.5" stroke-width="1.25"/>
+              <text><textPath href="#stamp-ring" textLength="289">IDENTITY VERIFIED · DEVELOPER PASS № 0001 · MMXXVI · </textPath></text>
+              <path d="M43.5 61.5 54 72l22.5-24.5" pathLength="1" data-stamp-tick/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Work ═══ -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__stage" data-stage>
+        <div class="work__veil" data-veil aria-hidden="true"></div>
+        <div class="work__room" aria-hidden="true">
+          <div class="work__curve work__curve--vault"></div>
+          <div class="work__curve work__curve--east"></div>
+          <div class="work__curve work__curve--west"></div>
+          <div class="work__paper"></div>
+          <div class="work__light work__light--morning" data-room-light></div>
+          <div class="work__light work__light--side" data-room-light></div>
+          <div class="work__light work__light--soft" data-room-light></div>
+          <canvas class="work__dust" data-room-dust></canvas>
+        </div>
+
+        <header class="work__head">
+          <p class="work__eyebrow">Case studies</p>
+          <h2 class="work__title" id="work-title">Selected <em>work</em></h2>
+        </header>
+
+        <div class="work__orbit" data-orbit>
+          <div class="work__ring" data-ring>
+            <div class="work__items" data-items>
+
+              <div class="work__card" data-card data-plate="stone" data-cut="fine">
+                <div class="work__shadow" data-shadow></div>
+                <div class="work__shadow-shift" data-shadow-shift></div>
+                <div class="work__tilt" data-tilt>
+                  <div class="work__layer" data-layer></div>
+                  <div class="work__face" data-face>
+                    <div class="work__mark" data-mark><span>OE</span></div>
+                    <div class="work__copy" data-copy>
+                      <div class="work__cardhead">
+                        <div>
+                          <h3 class="work__name">Online Examination System</h3>
+                          <p class="work__meta"><span>Python</span><span>Flask</span></p>
+                        </div>
+                        <p class="work__detail">Grading engine</p>
+                      </div>
+                      <p class="work__line">Admin &amp; student panels with <em>instant results.</em></p>
+                      <div class="work__cardfoot">
+                        <ul class="work__stack">
+                          <li>Flask</li><li>SQLite</li><li>HTML5</li>
+                        </ul>
+                        <span class="work__serial">01 / 03</span>
+                      </div>
+                    </div>
+                    <div class="work__gloss" data-gloss></div>
+                    <div class="work__spot" data-spot></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="work__card" data-card data-plate="sage" data-cut="round">
+                <div class="work__shadow" data-shadow></div>
+                <div class="work__shadow-shift" data-shadow-shift></div>
+                <div class="work__tilt" data-tilt>
+                  <div class="work__layer" data-layer></div>
+                  <div class="work__face" data-face>
+                    <div class="work__mark" data-mark><span>SM</span></div>
+                    <div class="work__copy" data-copy>
+                      <div class="work__cardhead">
+                        <div>
+                          <h3 class="work__name">Student Management System</h3>
+                          <p class="work__meta"><span>Java</span><span>Spring Boot</span></p>
+                        </div>
+                        <p class="work__detail">REST · CRUD</p>
+                      </div>
+                      <p class="work__line">Search, filtering and clean <em>pagination.</em></p>
+                      <div class="work__cardfoot">
+                        <ul class="work__stack">
+                          <li>Spring Boot</li><li>JPA</li><li>MySQL</li>
+                        </ul>
+                        <span class="work__serial">02 / 03</span>
+                      </div>
+                    </div>
+                    <div class="work__gloss" data-gloss></div>
+                    <div class="work__spot" data-spot></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="work__card" data-card data-plate="cobalt" data-cut="heavy">
+                <div class="work__shadow" data-shadow></div>
+                <div class="work__shadow-shift" data-shadow-shift></div>
+                <div class="work__tilt" data-tilt>
+                  <div class="work__layer" data-layer></div>
+                  <div class="work__face" data-face>
+                    <div class="work__mark" data-mark><span>CB</span></div>
+                    <div class="work__copy" data-copy>
+                      <div class="work__cardhead">
+                        <div>
+                          <h3 class="work__name">Online Cab Booking System</h3>
+                          <p class="work__meta"><span>Team project</span><span>MySQL</span></p>
+                        </div>
+                        <p class="work__detail">JavaScript</p>
+                      </div>
+                      <p class="work__line">Customers, drivers and routes in <em>one flow.</em></p>
+                      <div class="work__cardfoot">
+                        <ul class="work__stack">
+                          <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+                        </ul>
+                        <span class="work__serial">03 / 03</span>
+                      </div>
+                    </div>
+                    <div class="work__gloss" data-gloss></div>
+                    <div class="work__spot" data-spot></div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <svg class="work__floor" data-floor viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true">
+              <path data-floor-rim></path>
+              <path data-floor-rim></path>
+              <path data-floor-ticks></path>
+              <path data-floor-ticks></path>
+              <circle data-floor-station r="0"/><circle data-floor-station r="0"/><circle data-floor-station r="0"/>
+            </svg>
+          </div>
+        </div>
+
+        <p class="work__hint" data-hint><span aria-hidden="true">←</span>Scroll to turn<span aria-hidden="true">→</span></p>
+      </div>
+      <div class="work__spacer" aria-hidden="true"></div>
+    </section>
+
+    <!-- ═══ Process ═══ -->
+    <section class="process" id="process" aria-labelledby="process-title">
+      <header class="process__head">
+        <p class="process__eyebrow">Process</p>
+        <h2 class="process__title" id="process-title">How I <em>work</em></h2>
+      </header>
+      <ol class="process__steps">
+
+        <li class="process__step" data-step data-paper="stone">
+          <span class="process__shadow" data-shadow aria-hidden="true">
+            <span class="process__shadow-near" data-shadow-near></span>
+            <span class="process__shadow-far" data-shadow-far></span>
+          </span>
+          <div class="process__sheet" data-sheet>
+            <p class="process__tab"><span data-words>First</span></p>
+            <div class="process__face">
+              <h3 class="process__name"><span class="process__verb" data-words>Understand</span> <em data-words>the problem</em></h3>
+              <p class="process__text" data-words>Requirements, users and constraints — mapped carefully before a single line of code is written.</p>
+              <p class="process__yields" data-words><span class="sr-only">What comes of it: </span>Requirements<i aria-hidden="true">/</i>Scope<i aria-hidden="true">/</i>Context</p>
+              <span class="process__shade" data-shade aria-hidden="true"></span>
+              <span class="process__glint" data-glint aria-hidden="true"></span>
+            </div>
+          </div>
+        </li>
+
+        <li class="process__step" data-step data-paper="sage">
+          <span class="process__shadow" data-shadow aria-hidden="true">
+            <span class="process__shadow-near" data-shadow-near></span>
+            <span class="process__shadow-far" data-shadow-far></span>
+          </span>
+          <div class="process__sheet" data-sheet>
+            <p class="process__tab"><span data-words>Then</span></p>
+            <div class="process__face">
+              <h3 class="process__name"><span class="process__verb" data-words>Model</span> <em data-words>the data</em></h3>
+              <p class="process__text" data-words>Schemas, relations and SQL — structured so the data stays reliable as the application grows.</p>
+              <p class="process__yields" data-words><span class="sr-only">What comes of it: </span>Schema<i aria-hidden="true">/</i>Relations<i aria-hidden="true">/</i>Queries</p>
+              <span class="process__shade" data-shade aria-hidden="true"></span>
+              <span class="process__glint" data-glint aria-hidden="true"></span>
+            </div>
+          </div>
+        </li>
+
+        <li class="process__step" data-step data-paper="mist">
+          <span class="process__shadow" data-shadow aria-hidden="true">
+            <span class="process__shadow-near" data-shadow-near></span>
+            <span class="process__shadow-far" data-shadow-far></span>
+          </span>
+          <div class="process__sheet" data-sheet>
+            <p class="process__tab"><span data-words>Next</span></p>
+            <div class="process__face">
+              <h3 class="process__name"><span class="process__verb" data-words>Build</span> <em data-words>the API</em></h3>
+              <p class="process__text" data-words>Modular Flask services, clean REST endpoints and validation that behave predictably under load.</p>
+              <p class="process__yields" data-words><span class="sr-only">What comes of it: </span>Endpoints<i aria-hidden="true">/</i>Validation<i aria-hidden="true">/</i>Logic</p>
+              <span class="process__shade" data-shade aria-hidden="true"></span>
+              <span class="process__glint" data-glint aria-hidden="true"></span>
+            </div>
+          </div>
+        </li>
+
+        <li class="process__step" data-step data-paper="clay">
+          <span class="process__shadow" data-shadow aria-hidden="true">
+            <span class="process__shadow-near" data-shadow-near></span>
+            <span class="process__shadow-far" data-shadow-far></span>
+          </span>
+          <div class="process__sheet" data-sheet>
+            <p class="process__tab"><span data-words>Finally</span></p>
+            <div class="process__face">
+              <h3 class="process__name"><span class="process__verb" data-words>Refine</span> <em data-words>and ship</em></h3>
+              <p class="process__text" data-words>Testing with Postman, tightening queries and iterating until the API feels effortless.</p>
+              <p class="process__yields" data-words><span class="sr-only">What comes of it: </span>Testing<i aria-hidden="true">/</i>Docs<i aria-hidden="true">/</i>Iteration</p>
+              <span class="process__shade" data-shade aria-hidden="true"></span>
+              <span class="process__glint" data-glint aria-hidden="true"></span>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- ═══ Education ═══ -->
+    <section class="education" id="education" aria-labelledby="education-title">
+      <header class="education__head">
+        <p class="education__eyebrow">Background</p>
+        <h2 class="education__title" id="education-title">Education &amp; <em>credentials</em></h2>
+      </header>
+
+      <div class="education__grid">
+        <article class="edu" data-paper="stone">
+          <p class="edu__meta"><span>2024 — 2026</span><span>CGPA 7.5 / 10</span></p>
+          <h3 class="edu__degree">MCA</h3>
+          <p class="edu__full">Master of Computer Applications</p>
+          <p class="edu__school">Hindusthan College of Engineering and Technology</p>
+          <p class="edu__place">Anna University · Coimbatore</p>
+        </article>
+
+        <article class="edu" data-paper="sage">
+          <p class="edu__meta"><span>2021 — 2024</span><span>CGPA 7.2 / 10</span></p>
+          <h3 class="edu__degree">BCA</h3>
+          <p class="edu__full">Bachelor of Computer Applications</p>
+          <p class="edu__school">Malankara Catholic College</p>
+          <p class="edu__place">Manonmaniam Sundaranar University · Kanyakumari</p>
+        </article>
+      </div>
+
+      <h3 class="sr-only">Certifications</h3>
+      <ul class="certs">
+        <li class="cert">
+          <span class="cert__name">Python Programming</span>
+          <span class="cert__issuer">Udemy</span>
+          <span class="cert__year">2025</span>
+        </li>
+        <li class="cert">
+          <span class="cert__name">Java Programming</span>
+          <span class="cert__issuer">NPTEL</span>
+          <span class="cert__year">2026</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ═══ Contact ═══ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__badge" data-contact-badge>
+        <canvas class="contact__rope" data-contact-rope aria-hidden="true"></canvas>
+        <div class="contact__badge-inner" data-contact-inner>
+          <div class="pass__face pass__face--front">
+            <span class="pass__slot" aria-hidden="true"></span>
+            <div class="pass__head">
+              <span class="pass__brand">Jibin E</span>
+              <svg class="pass__nfc" viewBox="4 2.5 13 19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                <path d="M5.83 8.79A5 5 0 0 1 5.83 15.21"></path>
+                <path d="M8.89 6.21A9 9 0 0 1 8.89 17.79"></path>
+                <path d="M11.96 3.64A13 13 0 0 1 11.96 20.36"></path>
+              </svg>
+            </div>
+            <div class="pass__photo">
+              <img src="images/profile.jpg" alt="Jibin E" width="768" height="890" draggable="false">
+            </div>
+            <div class="pass__identity">
+              <div>
+                <p class="pass__name">Jibin E</p>
+                <p class="pass__role">Backend Developer</p>
+              </div>
+              <svg class="pass__qr" viewBox="0 0 29 29" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><use href="#qr-code"/></svg>
+            </div>
+            <div class="pass__status">
+              <span class="pass__live"><i aria-hidden="true"></i>Available for projects</span>
+              <span class="pass__serial">№ 0001</span>
+            </div>
+            <div class="pass__foot">
+              <span>Developer pass — MMXXVI</span>
+              <span class="pass__braille" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="pass__face pass__face--back">
+            <span class="pass__slot" aria-hidden="true"></span>
+            <div class="contact-back__head">
+              <span class="pass__brand">Contact</span>
+              <span class="contact-back__rule" aria-hidden="true"></span>
+              <span class="pass__serial">№ 0001</span>
+            </div>
+            <p class="contact-back__name">Jibin E</p>
+            <p class="contact-back__role">Python &amp; Backend Developer</p>
+            <ul class="contact-back__rows">
+              <li>
+                <a href="mailto:jibinedwin2003@gmail.com" data-for="email">
+                  <span>Email</span>
+                  <strong>jibinedwin2003@gmail.com</strong>
+                  <svg class="contact-back__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="5.6" y="5.6" width="8" height="8" rx="1.4"/>
+                    <path d="M10.4 3.6a1.4 1.4 0 0 0-1.4-1.4H3.8a1.4 1.4 0 0 0-1.4 1.4v5.2a1.4 1.4 0 0 0 1.4 1.4"/>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/jibinedwin" target="_blank" rel="noopener">
+                  <span>LinkedIn</span>
+                  <strong>in/jibinedwin</strong>
+                  <svg class="contact-back__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+917448692998">
+                  <span>Phone</span>
+                  <strong>+91 74486 92998</strong>
+                  <svg class="contact-back__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/jibinedwin" target="_blank" rel="noopener">
+                  <span>GitHub</span>
+                  <strong>github.com/jibinedwin</strong>
+                  <svg class="contact-back__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/>
+                  </svg>
+                </a>
+              </li>
             </ul>
-            <div class="mobile-menu-toggle" id="mobile-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
+            <p class="contact-back__note">Backend first, data backed. Open to Python, Flask
+              and API engineering roles.</p>
+            <div class="contact-back__scan">
+              <svg class="pass__qr" viewBox="0 0 29 29" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><use href="#qr-code"/></svg>
+              <div>
+                <span>QR code</span>
+                <em>Scan to connect</em>
+              </div>
             </div>
+            <div class="pass__foot">
+              <span>Kanyakumari, India</span>
+              <span>Developer pass · MMXXVI</span>
+            </div>
+          </div>
         </div>
-    </nav>
+      </div>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="container hero-container">
-            <div class="status-badge">
-                <span class="status-dot"></span>
-                <span>Open to Work & Opportunities</span>
-            </div>
-            <h1 class="hero-title">Hi, I'm <span class="text-gradient">Jibin E</span></h1>
-            <h2 class="typing-container">
-                <span class="typing-text" id="typing-text"></span><span class="cursor">&nbsp;</span>
-            </h2>
-            <p class="hero-description">
-                MCA student & Backend Developer specializing in Python, Flask, RESTful API architecture, and database design. Based in Kanyakumari, Tamil Nadu.
-            </p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-secondary">Contact Me</a>
-            </div>
-        </div>
+      <div class="contact__words">
+        <h2 class="contact__heading" id="contact-title" data-word>Let’s build something
+          <em class="contact__last" data-word>meaningful.
+            <svg class="contact__underline" viewBox="0 0 240 22" aria-hidden="true">
+              <mask id="contact-underline" maskUnits="userSpaceOnUse" x="-12" y="-12" width="264" height="46">
+                <path d="M4 15C52 8 96 4 140 5c30 .7 62 3.5 96 8" pathLength="1" data-pen/>
+              </mask>
+              <path d="M4 15C52 8 96 4 140 5c30 .7 62 3.5 96 8L236 14C202 10 170 7 140 6.4 96 5.4 52 9.4 4 16.4Z" mask="url(#contact-underline)"/>
+            </svg>
+          </em>
+        </h2>
+        <p class="contact__invitation" data-word>I’m always open to meaningful conversations about backend architecture, API design, and the systems behind them.</p>
+        <p class="contact__sign-off" data-word>Let’s build systems that scale with clarity.</p>
+      </div>
+
+      <ul class="contact__links" aria-label="Contact">
+        <li><a href="mailto:jibinedwin2003@gmail.com" data-for="email"><span>Email</span> jibinedwin2003@gmail.com</a></li>
+        <li><a href="https://linkedin.com/in/jibinedwin" target="_blank" rel="noopener"><span>LinkedIn</span> in/jibinedwin</a></li>
+        <li><a href="tel:+917448692998"><span>Phone</span> +91 74486 92998</a></li>
+        <li><a href="https://github.com/jibinedwin" target="_blank" rel="noopener"><span>GitHub</span> github.com/jibinedwin</a></li>
+      </ul>
+
+      <p class="sr-only" aria-live="polite" data-said></p>
+      <footer class="foot">
+        <span>Jibin E — Kanyakumari, India</span>
+        <span>© <span data-year>2026</span></span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
     </section>
+  </main>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title"><span class="title-prefix">//</span> About Me</h2>
-            <div class="about-grid">
-                <div class="profile-photo-container">
-                    <img src="images/profile.jpg" alt="Jibin E - Professional Passport Photo" class="profile-photo">
-                </div>
-                <div class="about-card terminal-card">
-                    <div class="terminal-header">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                        <span class="terminal-title">about_jibin.py</span>
-                    </div>
-                    <div class="terminal-body">
-                        <p><span class="code-keyword">class</span> <span class="code-class">Developer</span>:</p>
-                        <p class="indent-1"><span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):</p>
-                        <p class="indent-2">self.name = <span class="code-str">"Jibin E"</span></p>
-                        <p class="indent-2">self.role = <span class="code-str">"Python / Backend Developer"</span></p>
-                        <p class="indent-2">self.degree = <span class="code-str">"MCA @ Anna University"</span></p>
-                        <p class="indent-2">self.current_role = <span class="code-str">"Software Developer Intern @ Numota Technology"</span></p>
-                        <p class="indent-2">self.passions = [<span class="code-str">"Clean Architecture"</span>, <span class="code-str">"API Design"</span>, <span class="code-str">"Database Optimization"</span>]</p>
-                    </div>
-                </div>
-                <div class="about-details">
-                    <p class="about-text">
-                        I am a dedicated Python and backend developer currently pursuing my Master of Computer Applications (MCA) under Anna University. With a strong passion for building clean, scalable backend architecture, I focus on constructing robust RESTful APIs and reliable data models.
-                    </p>
-                    <p class="about-text">
-                        Currently, I am working as a Software Developer Intern at Numota Technology, where I design modular Flask APIs and integrate AI-powered capabilities into web applications.
-                    </p>
-                    <div class="info-grid">
-                        <div class="info-item">
-                            <span class="info-label">Location:</span>
-                            <span class="info-value">Kanyakumari, Tamil Nadu</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Email:</span>
-                            <a href="mailto:jibinedwin2003@gmail.com" class="info-value link">jibinedwin2003@gmail.com</a>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Phone:</span>
-                            <a href="tel:+917448692998" class="info-value link">+91-74486-92998</a>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">LinkedIn:</span>
-                            <a href="https://linkedin.com/in/jibinedwin" target="_blank" class="info-value link">linkedin.com/in/jibinedwin</a>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">GitHub:</span>
-                            <a href="https://github.com/jibinedwin" target="_blank" class="info-value link">github.com/jibinedwin</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title"><span class="title-prefix">//</span> Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3 class="skill-category">Languages</h3>
-                    <ul class="skill-list">
-                        <li>Python</li>
-                        <li>Java</li>
-                        <li>SQL</li>
-                    </ul>
-                </div>
-                <div class="skill-card">
-                    <h3 class="skill-category">Backend & Web</h3>
-                    <ul class="skill-list">
-                        <li>Flask</li>
-                        <li>Spring Boot</li>
-                        <li>RESTful APIs</li>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                    </ul>
-                </div>
-                <div class="skill-card">
-                    <h3 class="skill-category">Databases</h3>
-                    <ul class="skill-list">
-                        <li>MySQL</li>
-                        <li>SQLite</li>
-                        <li>Database Design</li>
-                        <li>SQL Joins</li>
-                        <li>JPA</li>
-                    </ul>
-                </div>
-                <div class="skill-card">
-                    <h3 class="skill-category">Tools & CS Core</h3>
-                    <ul class="skill-list">
-                        <li>Git & GitHub</li>
-                        <li>Postman</li>
-                        <li>VS Code</li>
-                        <li>OOP</li>
-                        <li>DBMS</li>
-                        <li>DSA</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title"><span class="title-prefix">//</span> Work Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content glass-card">
-                        <div class="experience-header">
-                            <div>
-                                <h3 class="role-title">Software Developer Intern</h3>
-                                <div class="company-name">Numota Technology · Thoothoor, Kanyakumari</div>
-                            </div>
-                            <div class="period-badge">June 2026 – Present</div>
-                        </div>
-                        <ul class="experience-bullets">
-                            <li>Developed backend applications using Python and Flask with modular architecture.</li>
-                            <li>Designed RESTful APIs for CRUD operations and core backend functionality.</li>
-                            <li>Structured MySQL databases for reliable data storage and quick retrieval.</li>
-                            <li>Integrated AI-powered features directly into Flask backend services.</li>
-                            <li>Debugged Flask framework issues and improved API execution stability.</li>
-                            <li>Utilized Git and GitHub for version control, code management, and collaboration.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title"><span class="title-prefix">//</span> Featured Projects</h2>
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card glass-card">
-                    <div class="project-content">
-                        <h3 class="project-title">Online Examination System</h3>
-                        <div class="tech-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Flask</span>
-                            <span class="tag">SQLite</span>
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                        </div>
-                        <ul class="project-bullets">
-                            <li>Admin and student panels with automatic grading engine for instant results.</li>
-                            <li>5-table SQLite relational schema (exams, questions, students, results, answers).</li>
-                            <li>Countdown timer feature with automatic test submission on timer expiry.</li>
-                        </ul>
-                    </div>
-                    <div class="project-footer">
-                        <a href="https://github.com/jibinedwin/Online_Examination_System" target="_blank" class="project-link">
-                            GitHub Repository &rarr;
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card glass-card">
-                    <div class="project-content">
-                        <h3 class="project-title">Student Management System</h3>
-                        <div class="tech-tags">
-                            <span class="tag">Java</span>
-                            <span class="tag">Spring Boot</span>
-                            <span class="tag">Spring Data JPA</span>
-                            <span class="tag">MySQL</span>
-                        </div>
-                        <ul class="project-bullets">
-                            <li>Full CRUD REST API supporting query search, filtering, and pagination.</li>
-                            <li>8-field MySQL schema featuring clean JPA entity mapping.</li>
-                            <li>Bean Validation and custom global exception handling middleware.</li>
-                        </ul>
-                    </div>
-                    <div class="project-footer">
-                        <a href="https://github.com/jibinedwin/Student_Management_System" target="_blank" class="project-link">
-                            GitHub Repository &rarr;
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card glass-card">
-                    <div class="project-content">
-                        <h3 class="project-title">Online Cab Booking System</h3>
-                        <div class="tech-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">MySQL</span>
-                        </div>
-                        <ul class="project-bullets">
-                            <li>Responsive cab booking platform created in collaboration with a 3-member team.</li>
-                            <li>MySQL data layer handling customers, drivers, routes, and bookings.</li>
-                            <li>Client-side form validation and interactive booking management UI.</li>
-                        </ul>
-                    </div>
-                    <div class="project-footer">
-                        <span class="project-link disabled">Team Project</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education & Certifications -->
-    <section id="education" class="section">
-        <div class="container">
-            <div class="two-column-grid">
-                <!-- Education Column -->
-                <div>
-                    <h2 class="section-title"><span class="title-prefix">//</span> Education</h2>
-                    <div class="education-list">
-                        <div class="education-card glass-card">
-                            <h3 class="edu-degree">MCA — Master of Computer Applications</h3>
-                            <div class="edu-institution">Hindusthan College of Engineering and Technology</div>
-                            <div class="edu-meta">Anna University · Coimbatore · 2024–2026</div>
-                            <div class="edu-score">CGPA: 7.5 / 10</div>
-                        </div>
-                        <div class="education-card glass-card">
-                            <h3 class="edu-degree">BCA — Bachelor of Computer Applications</h3>
-                            <div class="edu-institution">Malankara Catholic College</div>
-                            <div class="edu-meta">Manonmaniam Sundaranar University · Kanyakumari · 2021–2024</div>
-                            <div class="edu-score">CGPA: 7.2 / 10</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Certifications Column -->
-                <div>
-                    <h2 class="section-title"><span class="title-prefix">//</span> Certifications</h2>
-                    <div class="certifications-list">
-                        <div class="cert-card glass-card">
-                            <div class="cert-icon">📜</div>
-                            <div>
-                                <h3 class="cert-name">Python Programming</h3>
-                                <div class="cert-issuer">Udemy · 2025</div>
-                            </div>
-                        </div>
-                        <div class="cert-card glass-card">
-                            <div class="cert-icon">📜</div>
-                            <div>
-                                <h3 class="cert-name">Java Programming</h3>
-                                <div class="cert-issuer">NPTEL · 2026</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title"><span class="title-prefix">//</span> Get In Touch</h2>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <div class="status-badge mb-4">
-                        <span class="status-dot"></span>
-                        <span>Open to Opportunities</span>
-                    </div>
-                    <h3 class="contact-heading">Let's connect and build together</h3>
-                    <p class="contact-subtext">
-                        Whether you have a job opportunity, a project idea, or just want to discuss backend development and API design, feel free to drop me a message.
-                    </p>
-                    <div class="contact-links-list">
-                        <a href="mailto:jibinedwin2003@gmail.com" class="contact-link-item">
-                            <span class="icon">✉</span> jibinedwin2003@gmail.com
-                        </a>
-                        <a href="tel:+917448692998" class="contact-link-item">
-                            <span class="icon">📞</span> +91-74486-92998
-                        </a>
-                        <a href="https://linkedin.com/in/jibinedwin" target="_blank" class="contact-link-item">
-                            <span class="icon">🔗</span> linkedin.com/in/jibinedwin
-                        </a>
-                        <a href="https://github.com/jibinedwin" target="_blank" class="contact-link-item">
-                            <span class="icon">💻</span> github.com/jibinedwin
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-form-container glass-card">
-                    <form id="contact-form" class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" required placeholder="Your Name">
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" required placeholder="your.email@example.com">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" rows="5" required placeholder="Hello Jibin, I'd like to talk about..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-                        <div id="form-status" class="form-status"></div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <p>&copy; 2026 Jibin E. All rights reserved.</p>
-            <p class="footer-subtext">Designed with terminal aesthetics & built with HTML/CSS/JS.</p>
-        </div>
-    </footer>
-
-    <script type="module" src="script/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
